@@ -39,10 +39,10 @@
     options asus_nb_wmi wapf=4
   '';
 
-  services.scx = {
-    enable = true;
-    scheduler = "scx_p2dq";
-  };
+  # services.scx = {
+  #   enable = true;
+  #   scheduler = "scx_p2dq";
+  # };
 
   # Battery
   services.power-profiles-daemon.enable = false;

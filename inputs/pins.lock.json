@@ -1,19 +1,24 @@
 {
   "$declared": {
+    "disko": "github:nix-community/disko?ref=master",
     "glide-browser": "github:glide-browser/glide.nix",
-    "nixos-credentials": "git+ssh://git@github.com/UndefProphet/.nixos.credentials?ref=hjem-move",
+    "hjem": "github:feel-co/hjem?ref=main",
+    "import-tree": "github:denful/import-tree?ref=main",
+    "nixpkgs": "github:nixos/nixpkgs?ref=nixos-unstable",
     "nixvim": "github:nix-community/nixvim",
+    "nur": "github:nix-community/NUR?ref=master",
     "palette-nix": "github:undefprophet/palette.nix?ref=main",
     "sops-nix": "github:Mic92/sops-nix?ref=master",
-    "spicetify": "github:Gerg-L/spicetify-nix"
+    "spicetify": "github:Gerg-L/spicetify-nix",
+    "tack": "github:manic-systems/tack"
   },
   "disko": {
     "type": "github",
     "owner": "nix-community",
     "repo": "disko",
-    "rev": "cedd626e11b635470fa6f9fdb8ad79b0075dd7f9",
-    "narHash": "sha256-3hSJlv8mUVnZPMWK2+CM7a9O+nR6Z4mCh27NfLCmTPc=",
-    "lastModified": 1792526520
+    "rev": "1dd30c29c88d99ce295f15e27f93c49bc5fbae07",
+    "narHash": "sha256-h2BYMW4nTFpIqnMd8gwAPFmJAp/1wWLQ6vT0NfL5qt4=",
+    "lastModified": 1794328522
   },
   "flake-parts": {
     "type": "github",
@@ -35,9 +40,9 @@
     "type": "github",
     "owner": "feel-co",
     "repo": "hjem",
-    "rev": "d219ef55ab7311d884cf33e114561082fec95f34",
-    "narHash": "sha256-BohcZsIqBOd6YL6+jUkdM4GE+aQc72E6yrqVyt1z5X4=",
-    "lastModified": 1793026809
+    "rev": "2f56c85f80a52c23fb3e956119ca80975a2b9ceb",
+    "narHash": "sha256-k/nDw1zTlCmhA2K3odt/gy4uDiS002x8Nc14lQxvpY8=",
+    "lastModified": 1794842388
   },
   "import-tree": {
     "type": "github",
@@ -47,37 +52,29 @@
     "narHash": "sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s=",
     "lastModified": 1788467110
   },
-  "nixos-credentials": {
-    "type": "git",
-    "url": "ssh://git@github.com/UndefProphet/.nixos.credentials",
-    "ref": "refs/heads/hjem-move",
-    "rev": "684eaa3e7d7e61b7557e6c341dc07dd1ac2ddcb2",
-    "narHash": "sha256-iUMS2BOzmFyJhxT8coxpERFTaD2M1goOVGMoi240azo=",
-    "lastModified": 1793339880
-  },
   "nixpkgs": {
     "type": "github",
     "owner": "nixos",
     "repo": "nixpkgs",
-    "rev": "3ec636362e1816bc2f0888fa0fa2c69f1bc9e504",
-    "narHash": "sha256-rZLrzrC6i+jnTAlvPZHogKDulY7WWDEv9hJeHieO7Zw=",
-    "lastModified": 1792773339
+    "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+    "narHash": "sha256-S5keGWzaKpuXo9MNoIC2FfTIuTyTnx8P4NhYJMEsTLI=",
+    "lastModified": 1795085501
   },
   "nixvim": {
     "type": "github",
     "owner": "nix-community",
     "repo": "nixvim",
-    "rev": "453dc9c5037e6d1bec81d2a51ddacd58a2f44e9c",
-    "narHash": "sha256-yJ072hxngo/srNdLTp4BlFeo0hedwnKicI3TGlSXLFE=",
-    "lastModified": 1792203519
+    "rev": "44849d3d24b28d59fa963bd832ec59c60c56a34c",
+    "narHash": "sha256-vS4BTt6CkLn2BLcYA7kZUxFNnZpPgW0GJ73s/VoPhWc=",
+    "lastModified": 1794408140
   },
   "nur": {
     "type": "github",
     "owner": "nix-community",
     "repo": "NUR",
-    "rev": "a9d52e0d2f9fb3fa80ed968ad4a8129051f12585",
-    "narHash": "sha256-0tzBVPDBmx1tLoLAKI1uttapmj1tB8sRALeeQAvX4aA=",
-    "lastModified": 1791577525
+    "rev": "ca96a6b49fded978899b144f4843629af0d92cc2",
+    "narHash": "sha256-ZiF49BCTX6PKDISGH7qO9PrP63d2RP4JzCbdttYU8mU=",
+    "lastModified": 1794591237
   },
   "palette-nix": {
     "type": "github",
@@ -91,9 +88,9 @@
     "type": "github",
     "owner": "Mic92",
     "repo": "sops-nix",
-    "rev": "60182817ee048ac94b4c68ea76d5ef2e8aac730d",
-    "narHash": "sha256-Y/JIHTnMlOabDfyaSBubWGLDIVGihLEUuoMhFvQKaDo=",
-    "lastModified": 1793052255
+    "rev": "11e5885d241743ff0193465d533b20e754bc3ce0",
+    "narHash": "sha256-3q/hxp/flW1PnV3Dx+H3p8kHGEHJ7251BqVMNsAAB9E=",
+    "lastModified": 1794624949
   },
   "spicetify": {
     "type": "github",
@@ -107,8 +104,8 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "f7cce4f7e53c9482661b158824522fefef2d7920",
-    "narHash": "sha256-vOIIx/QU6xEjMZTMZM8GNNXS/p4Idvw8V09KT5zNwTI=",
-    "lastModified": 1792630541
+    "rev": "3cfa5c3f129b754c3f39f0dedc3fa2c352651e5b",
+    "narHash": "sha256-BIsamtBAElAO2TEMK6UsPHp2kCHpMwqULjBwSpq2hhI=",
+    "lastModified": 1794846300
   }
 }

@@ -7,15 +7,14 @@ url = "gh:nix-community/disko?ref=master"
 [inputs.flake-parts]
 url = "gh:hercules/flake-parts?ref=main"
 
+[inputs.glide-browser]
+url = "gh:glide-browser/glide.nix"
+
 [inputs.hjem]
 url = "gh:feel-co/hjem?ref=main"
 
 [inputs.import-tree]
 url = "gh:denful/import-tree?ref=main"
-
-[inputs.nixos-credentials]
-type = "fetch"
-url = "git+ssh://git@github.com/UndefProphet/.nixos.credentials?ref=hjem-move"
 
 [inputs.nixpkgs]
 url = "gh:nixos/nixpkgs?ref=nixos-unstable"
@@ -25,9 +24,6 @@ url = "gh:nix-community/nixvim"
 
 [inputs.nur]
 url = "gh:nix-community/NUR?ref=master"
-
-[inputs.glide-browser]
-url = "gh:glide-browser/glide.nix"
 
 [inputs.palette-nix]
 url = "gh:undefprophet/palette.nix?ref=main"

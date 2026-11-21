@@ -25,6 +25,16 @@
 
       jsonFormat = pkgs.formats.json { };
 
+      # Policies are baked into the browser's distribution/policies.json by the
+      # Firefox wrapper, so they only apply to a wrapped package.
+      finalPackage =
+        if cfg.package == null then
+          null
+        else if cfg.policies == { } then
+          cfg.package
+        else
+          cfg.package.override { extraPolicies = cfg.policies; };
+
       userPrefValue =
         pref:
         builtins.toJSON (
@@ -196,6 +206,28 @@
           default = "";
         };
 
+        policies = lib.mkOption {
+          description = ''
+            Enterprise policies written to the browser's
+            distribution/policies.json. See
+            https://mozilla.github.io/policy-templates/ for available options.
+
+            Requires a wrapped package (for example the default
+            glide-browser-bin), since the Firefox wrapper generates the file.
+          '';
+          type = attrsOf jsonFormat.type;
+          default = { };
+          example = {
+            ExtensionSettings = {
+              "*".installation_mode = "blocked";
+              "uBlock0@raymondhill.net" = {
+                install_url = "https://addons.mozilla.org/firefox/downloads/latest/ublock-origin/latest.xpi";
+                installation_mode = "force_installed";
+              };
+            };
+          };
+        };
+
         profiles = lib.mkOption {
           description = "Attribute set of glide profiles.";
           type = attrsOf (
@@ -294,7 +326,7 @@
       config = lib.mkIf cfg.enable (
         lib.mkMerge [
           {
-            packages = lib.optional (cfg.package != null) cfg.package;
+            packages = lib.optional (finalPackage != null) finalPackage;
           }
 
           (lib.mkIf (cfg.nativeMessagingHosts != [ ]) {

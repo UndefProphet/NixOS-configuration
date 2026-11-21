@@ -14,6 +14,28 @@
           enable = true;
           nativeMessagingHosts = [ pkgs.keepassxc ];
 
+          policies.ExtensionSettings = {
+            "uBlock0@raymondhill.net" = {
+              install_url = "https://addons.mozilla.org/firefox/downloads/latest/ublock-origin/latest.xpi";
+              installation_mode = "force_installed";
+            };
+
+            "sponsorblock@ajay.app" = {
+              install_url = "https://addons.mozilla.org/firefox/downloads/latest/sponsorblock/latest.xpi";
+              installation_mode = "force_installed";
+            };
+
+            "keepassxc-browser@keepassxc.org" = {
+              install_url = "https://addons.mozilla.org/firefox/downloads/latest/keepassxc-browser/latest.xpi";
+              installation_mode = "force_installed";
+            };
+
+            "FirefoxColor@mozilla.com" = {
+              install_url = "https://addons.mozilla.org/firefox/downloads/latest/firefox-color/latest.xpi";
+              installation_mode = "force_installed";
+            };
+          };
+
           profiles =
             let
               defaults = {
@@ -55,12 +77,7 @@
 
                 extensions = {
                   force = true;
-                  packages = with pkgs.nur.repos.rycee.firefox-addons; [
-                    keepassxc-browser
-                    ublock-origin
-                    sponsorblock
-                    firefox-color
-                  ];
+
                   settings = {
                     "FirefoxColor@mozilla.com".settings = {
                       firstRunDone = true;

@@ -29,15 +29,6 @@
                 "10vw",
               );
             });
-
-            glide.styles.add(css`
-              #sidebar-container[sidebar-launcher-expanded],
-              #sidebar-container:has(> sidebar-main[expanded]) {
-                width: 10vw !important;
-                min-width: 10vw !important;
-                max-width: 10vw !important;
-              }
-            `);
           '';
       };
     };

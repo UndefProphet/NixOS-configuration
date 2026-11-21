@@ -56,6 +56,7 @@
                   "sidebar.expandOnHover" = true; # Expand on hover.
                   "sidebar.animation.enabled" = false; # Make everything instant.
                   "sidebar.main.tools" = "aichat,syncedtabs,history,bookmarks"; # Sidebar utilities at the bottom.
+                  "browser.fullscreen.autohide" = false; # Keep sidebar visible in fullscreen mode.
                 };
 
                 userChrome = # css

@@ -23,6 +23,7 @@
           enable = true;
           settings = {
             confirm_os_window_close = 0;
+            cursor_trail = 2;
 
             "map ctrl+shift+enter" = "launch --cwd=current --type=os-window";
           };

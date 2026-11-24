@@ -62,6 +62,7 @@
             enable = true;
             defaultEditor = true;
           };
+          conf.programs.git.enable = lib.mkDefault true;
         })
 
         (lib.mkIf cfg.ssh {
@@ -89,8 +90,6 @@
             wiremix
             bluetui
             btop
-            git
-            lazygit
             discord
             vlc
           ];

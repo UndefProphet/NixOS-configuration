@@ -43,6 +43,7 @@
           packages = with pkgs; [
             nixd
             nil
+            nix-inspect
             sops
             inputs'.tack.packages.default
             inputs'.hjem.packages.hjem

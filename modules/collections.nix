@@ -49,7 +49,10 @@
 
             programs = {
               direnv.enable = true;
-              nh.enable = true;
+              nh = {
+                enable = true;
+                flake = "${config.hj.directory}/development/nixos-configuration";
+              };
               nix-your-shell.enable = true;
             };
           };

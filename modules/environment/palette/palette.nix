@@ -16,7 +16,7 @@
         enable = true;
         _startIncrementFromOneGetBase = false;
         colorscheme = ./colorschemes/gruvbox.yml;
-        opacity = 0.90;
+        opacity = 0.85;
 
         icons = {
           system = {

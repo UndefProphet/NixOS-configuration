@@ -10,7 +10,7 @@
           order = 0;
           content = # lua
             ''
-              focusColor = "rgb(${base0e.withoutHash})"
+              focusColor = "rgb(${base0b.withoutHash})"
               unfocusColor = "rgb(${base00.withoutHash})"
               hiddenColor = "rgb(${base12.withoutHash})"
               hiddenFocusedColor = "rgb(${base13.withoutHash})"

@@ -56,10 +56,15 @@
   services.tlp = {
     enable = true;
     settings = {
-      CPU_SCALING_GOVERNOR_ON_AC = "balancepower";
+      # Stay on the balanced profile no matter the power source; TLP's default
+      # would pick performance on AC and balanced on battery.
+      TLP_AUTO_SWITCH = 0;
+      TLP_PROFILE_DEFAULT = "BAL";
+
+      CPU_SCALING_GOVERNOR_ON_AC = "powersave";
       CPU_SCALING_GOVERNOR_ON_BAT = "powersave";
 
-      CPU_ENERGY_PERF_POLICY_ON_AC = "balancepower";
+      CPU_ENERGY_PERF_POLICY_ON_AC = "balance_performance";
       CPU_ENERGY_PERF_POLICY_ON_BAT = "power";
 
       CPU_MIN_PERF_ON_AC = 0;

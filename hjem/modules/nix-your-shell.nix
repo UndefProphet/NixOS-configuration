@@ -22,9 +22,10 @@
       };
 
       config = lib.mkIf cfg.enable {
-        packages =
-          [ cfg.package ]
-          ++ lib.optionals cfg.nix-output-monitor.enable [ cfg.nix-output-monitor.package ];
+        packages = [
+          cfg.package
+        ]
+        ++ lib.optionals cfg.nix-output-monitor.enable [ cfg.nix-output-monitor.package ];
 
         programs.fish.interactiveShellInit = ''
           ${lib.getExe cfg.package} ${lib.optionalString cfg.nix-output-monitor.enable "--nom "}fish | source

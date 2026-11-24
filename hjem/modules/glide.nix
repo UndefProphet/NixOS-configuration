@@ -175,6 +175,10 @@
           "${rootDir}/chrome/userChrome.css".text = profile.userChrome;
         })
 
+        // (lib.optionalAttrs (profile.userContent != "") {
+          "${rootDir}/chrome/userContent.css".text = profile.userContent;
+        })
+
         // (lib.optionalAttrs (profile.search.engines != { }) {
           "${rootDir}/search.json.mozlz4" = {
             source = mkSearchFile name profile;
@@ -291,6 +295,12 @@
 
                   userChrome = lib.mkOption {
                     description = "userChrome.css applied to the profile.";
+                    type = lib.types.lines;
+                    default = "";
+                  };
+
+                  userContent = lib.mkOption {
+                    description = "userContent.css applied to the profile.";
                     type = lib.types.lines;
                     default = "";
                   };

@@ -19,14 +19,14 @@
             // Generic
             glide.keymaps.set("normal", "U", "tab_reopen");
 
-            // Keep the vertical-tabs sidebar at 10vw even after a manual resize.
+            // Keep the vertical-tabs sidebar at 15vw even after a manual resize.
             // Firefox stores the dragged width in sidebar state and applies it as
             // an inline style on #sidebar-container (plus a customWidth attribute
             // on sidebar-main), which is why only the tabs inside changed before.
             glide.autocmds.create("ConfigLoaded", () => {
               document.documentElement.style.setProperty(
                 "--sidebar-expanded-launcher-width",
-                "10vw",
+                "15vw",
               );
             });
           '';

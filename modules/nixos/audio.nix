@@ -17,6 +17,10 @@
         security.rtkit.enable = true;
         services.playerctld.enable = true; # Enable to manage audio from audio sources.
 
+        hj.packages = with pkgs; [
+          qpwgraph
+        ];
+
         services.pipewire = {
           enable = true;
           alsa.enable = true;

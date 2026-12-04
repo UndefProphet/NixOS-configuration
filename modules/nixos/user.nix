@@ -64,12 +64,11 @@
           pictures = "pictures";
           videos = "videos";
           publicShare = "public";
-          templates = "templates";
+          templates = "documents/templates";
 
           # Non standard
           screenshots = "pictures/screenshots";
           development = "development";
-          tmp = "temp";
         };
       };
     };

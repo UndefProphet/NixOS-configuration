@@ -31,9 +31,10 @@
             };
             session = {
               sidebar = "auto";
-              scrollbr = true;
+              scrollbar = true;
               thinking = "show";
               grouping = "auto";
+              verbosity = "high";
               image_preview = true;
               tps = true;
               markdown = "rendered";
@@ -48,27 +49,34 @@
 
           settings = {
 
-            mcp = {
+            mcp.servers = {
               context7 = {
-                enabled = true;
                 type = "remote";
                 url = "https://mcp.context7.com/mcp";
+                oauth = false;
                 headers = {
                   "CONTEXT7_API_KEY" = "{file:${config.sops.secrets."mcp/context7".path}}";
                 };
               };
 
               tavily = {
-                enabled = true;
                 type = "local";
                 command = [
                   "npx"
                   "-y"
                   "tavily-mcp"
                 ];
-                url = "https://mcp.tavily.com/mcp";
                 environment = {
                   TAVILY_API_KEY = "{file:${config.sops.secrets."mcp/tavily".path}}";
+                };
+              };
+
+              n8n-mcp = {
+                type = "remote";
+                url = "https://n8n.uprph.dev/mcp-server/http";
+                oauth = false;
+                headers = {
+                  Authorization = "Bearer {file:${config.sops.secrets."mcp/n8n".path}}";
                 };
               };
             };

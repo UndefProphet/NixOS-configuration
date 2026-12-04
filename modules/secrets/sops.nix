@@ -51,6 +51,11 @@
             owner = username;
           };
 
+          secrets."mcp/n8n" = {
+            sopsFile = ./agent.yaml;
+            owner = username;
+          };
+
         };
       };
     };
